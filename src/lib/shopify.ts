@@ -1,4 +1,4 @@
-import { ShopifyProduct } from '../types/tracking';
+import type { ShopifyProduct } from '../types/tracking';
 
 const SHOPIFY_DOMAIN = import.meta.env.VITE_SHOPIFY_DOMAIN || '';
 const STOREFRONT_TOKEN = import.meta.env.VITE_SHOPIFY_STOREFRONT_TOKEN || '';
