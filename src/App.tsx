@@ -1,16 +1,17 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import LookupPage from './pages/LookupPage';
 
-function Placeholder({ name }: { name: string }) {
-  return <div className="p-8 text-center">{name}</div>
+function TrackingPlaceholder() {
+  return <div className="p-8 text-center">Tracking (coming next)</div>;
 }
 
 export default function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<Placeholder name="Lookup" />} />
-        <Route path="/t" element={<Placeholder name="Tracking" />} />
+        <Route path="/" element={<LookupPage />} />
+        <Route path="/t" element={<TrackingPlaceholder />} />
       </Routes>
     </BrowserRouter>
-  )
+  );
 }
